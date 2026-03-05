@@ -1,4 +1,5 @@
-﻿using System.Runtime.Intrinsics.Arm;
+﻿using System.Reflection.Metadata;
+using System.Runtime.Intrinsics.Arm;
 
 internal class Program
 {
@@ -19,7 +20,7 @@ internal class Program
             System.Console.WriteLine("3 - multiplicação");
             System.Console.WriteLine("4 - divisão");
             System.Console.WriteLine("s - Sair");
-            string operecao = Console.ReadLine();
+            string? operecao = Console.ReadLine();
 
             if (operecao == "s")
             {
@@ -29,10 +30,23 @@ internal class Program
             }
 
             Console.WriteLine("Digite o primeiro numero: ");
-            string PrimeiroNumero = Console.ReadLine();
+            string? PrimeiroNumero = Console.ReadLine();
 
             Console.WriteLine("Digite o segundo numero: ");
-            string SegundoNumero = Console.ReadLine();
+            string? SegundoNumero = Console.ReadLine();
+
+            bool primeiroNumeroVazio = string.IsNullOrEmpty(PrimeiroNumero);
+            bool segundoNumeroVazio =string.IsNullOrEmpty(SegundoNumero);
+
+            
+
+            if (primeiroNumeroVazio == true || segundoNumeroVazio == true)
+            {
+                System.Console.WriteLine("Digite um numero valido!");
+                Console.ReadLine();
+
+                continue;
+            }
 
             int numero1 = Convert.ToInt32(PrimeiroNumero);
             int numero2 = Convert.ToInt32(SegundoNumero);
