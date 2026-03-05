@@ -48,10 +48,10 @@ internal class Program
                 continue;
             }
 
-            int numero1 = Convert.ToInt32(PrimeiroNumero);
-            int numero2 = Convert.ToInt32(SegundoNumero);
+            decimal numero1 = Convert.ToDecimal(PrimeiroNumero);
+            decimal numero2 = Convert.ToDecimal(SegundoNumero);
 
-            int resultado;
+            decimal resultado;
 
             if (operecao == "1")
             {
