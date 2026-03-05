@@ -19,6 +19,7 @@ internal class Program
             System.Console.WriteLine("2 - subtração");
             System.Console.WriteLine("3 - multiplicação");
             System.Console.WriteLine("4 - divisão");
+            System.Console.WriteLine("5 - tabuada");
             System.Console.WriteLine("s - Sair");
             string? operecao = Console.ReadLine();
 
@@ -28,6 +29,30 @@ internal class Program
 
                 continue;
             }
+
+            // Logica da tabuada
+            if (operecao == "5")
+            {
+                System.Console.WriteLine("Digite o numero para a tabuada: ");
+
+                int numeroTabuada = Convert.ToInt32(Console.ReadLine());
+
+                // for = para cada
+                for (int contador = 1; contador <= 10; contador++)
+                {
+                    System.Console.WriteLine(numeroTabuada + "X" + contador + "=" + numeroTabuada * contador);
+
+                    
+                }
+                System.Console.WriteLine("--------------------------");
+                Console.ReadLine();
+
+                continue;
+            }
+
+
+
+            // Logica das operações de calculo
 
             Console.WriteLine("Digite o primeiro numero: ");
             string? PrimeiroNumero = Console.ReadLine();
