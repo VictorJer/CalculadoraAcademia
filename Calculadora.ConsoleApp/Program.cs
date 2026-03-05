@@ -53,36 +53,22 @@ internal class Program
 
             decimal resultado;
 
-            if (operecao == "1")
+            switch (operecao)
             {
-                resultado = numero1 + numero2;
-
-                Console.WriteLine("o primeiro numero foi: " + PrimeiroNumero);
-                Console.WriteLine("o segundo numero foi: " + SegundoNumero);
-
-                Console.WriteLine("a soma dos numeros é: " + resultado);
-            }
-            else if (operecao == "2")
-            {
-                resultado = numero1 - numero2;
-
-                Console.WriteLine("o primeiro numero foi: " + PrimeiroNumero);
-                Console.WriteLine("o segundo numero foi: " + SegundoNumero);
-
-                Console.WriteLine("a subtração dos numeros é: " + resultado);
-            }
-            else if (operecao == "3")
-            {
-                resultado = numero1 * numero2;
-
-                Console.WriteLine("o primeiro numero foi: " + PrimeiroNumero);
-                Console.WriteLine("o segundo numero foi: " + SegundoNumero);
-
-                Console.WriteLine("a multiplicação dos numeros é: " + resultado);
-            }
-            else if (operecao == "4")
-            {
-                if (numero2 == 0)
+                case "1":
+                    resultado = numero1 + numero2;
+                    System.Console.WriteLine("a soma de" + numero1 + "e" + numero2 + "é: " + resultado);
+                    break;
+                case "2":
+                    resultado = numero1 - numero2;
+                    System.Console.WriteLine("a subitração de" + numero1 + "e" + numero2 + "é: " + resultado);
+                    break;
+                case "3":
+                    resultado = numero1 * numero2;
+                    System.Console.WriteLine("a multiplicação de" + numero1 + "e" + numero2 + "é: " + resultado);
+                    break;
+                case "4":
+                    if (numero2 == 0)
                 {
                     System.Console.WriteLine("Não e possivel fazer uma divisão por zero. Tente novamente.");
 
@@ -90,14 +76,19 @@ internal class Program
                 }
 
                 resultado = numero1 / numero2;
+                System.Console.WriteLine("a divizão de" + numero1 + "e" + numero2 + "é: " + resultado);
+                    break;
 
-                Console.WriteLine("o primeiro numero foi: " + PrimeiroNumero);
-                Console.WriteLine("o segundo numero foi: " + SegundoNumero);
+                    default:
+                        System.Console.WriteLine("selecione uma operação valida!");
+                        Console.ReadLine();
 
-                Console.WriteLine("a divisão dos numeros é: " + resultado);
+                        continue;
+
             }
-            
 
+            System.Console.WriteLine("");
+           
             System.Console.WriteLine("------------------------------------------------------------");
 
             Console.ReadLine();
