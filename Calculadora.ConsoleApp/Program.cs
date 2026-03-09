@@ -5,6 +5,8 @@ internal class Program
 {
     private static void Main(string[] args)
     {
+        string[] historicoOpercao = new string [10];
+
         bool deveContinuar = true;
 
         while (deveContinuar == true)
@@ -20,6 +22,7 @@ internal class Program
             System.Console.WriteLine("3 - multiplicação");
             System.Console.WriteLine("4 - divisão");
             System.Console.WriteLine("5 - tabuada");
+            System.Console.WriteLine("6 - Historico de operações");
             System.Console.WriteLine("s - Sair");
             string? operecao = Console.ReadLine();
 
@@ -48,6 +51,13 @@ internal class Program
                 Console.ReadLine();
 
                 continue;
+            }
+            else if (operecao == "6")
+            {
+                for (int Cont = 1; Cont <= 10; Cont++)
+                {
+                    
+                }
             }
 
 
